@@ -42,8 +42,6 @@ Input and output operands can specify an explicit register class from which the 
 | `reg_ptr`      | 32-bit address registers       |
 | `reg64`        | 64-bit extended data registers |
 
-Source: Register classes supported for TriCore.
-
 ### Example
 
 ```rust
@@ -71,11 +69,11 @@ It is only supported for compatibility with existing sources and can be omitted.
 
 ### `L`
 
-This modifier is only valid on extended data/address registers and prints the lower 32-bit register name, for example `d2` for extended data register `e2`. 【1-8d93b6】
+This modifier is only valid on extended data/address registers and prints the lower 32-bit register name, for example `d2` for extended data register `e2`.
 
 ### `H`
 
-This modifier is only valid on extended data/address registers and prints the upper 32-bit register name, for example `d3` for extended data register `e2`. 【1-8d93b6】
+This modifier is only valid on extended data/address registers and prints the upper 32-bit register name, for example `d3` for extended data register `e2`.
 
 ### Example
 

@@ -12,5 +12,4 @@ This repository contains the required definition of Rust compiler and core libra
   - [trap](./aurix_intrisics/trap.md)
   - [util](./aurix_intrisics/util.md)
   - [vm](./aurix_intrisics/vm.md)
-- [C EABI Extension](./c_eabi_extension.md)
 - [Inline Assembly Conventions](./inline_assembly_conventions.md)
